@@ -1,0 +1,14 @@
+name: MustikTalismans
+version: '1.0'
+main: me.mustik.talisman.MustikTalismans
+api-version: '1.21.11'
+commands:
+  talisman:
+    description: Талисманы и сферы
+    usage: "/talisman list | give <ник> <название>"
+    permission: mustiktalisman.admin
+  autototem:
+    description: Включить или выключить авто-тотем
+permissions:
+  mustiktalisman.admin:
+    default: op

@@ -1,0 +1,33 @@
+# type: totem (талисман) или sphere (сфера)
+# эффекты: название:уровень. Работают, пока предмет во второй руке
+items:
+  berserk:
+    name: "Талисман берсерка"
+    type: totem
+    buffs: ["strength:2", "speed:1"]
+    debuffs: ["hunger:2"]
+  tank:
+    name: "Талисман танка"
+    type: totem
+    buffs: ["resistance:2"]
+    debuffs: ["slowness:2"]
+  miner:
+    name: "Талисман шахтёра"
+    type: totem
+    buffs: ["haste:2", "night_vision:1"]
+    debuffs: ["weakness:1"]
+  wind:
+    name: "Сфера ветра"
+    type: sphere
+    buffs: ["speed:3", "jump_boost:2"]
+    debuffs: ["weakness:1"]
+  life:
+    name: "Сфера жизни"
+    type: sphere
+    buffs: ["regeneration:2"]
+    debuffs: ["mining_fatigue:1"]
+  fire:
+    name: "Сфера огня"
+    type: sphere
+    buffs: ["fire_resistance:1", "strength:1"]
+    debuffs: ["slowness:1"]
